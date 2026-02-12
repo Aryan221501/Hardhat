@@ -1,0 +1,42 @@
+# .gitignore
+# filepath: /C:/Users/rajar/OneDrive/Desktop/Training/hardhat_patrick/.gitignore
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Hardhat files
+cache/
+artifacts/
+typechain-types/
+
+# Coverage reports
+coverage/
+coverage.json
+.coverage_artifacts
+.coverage_cache
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hardhat
+deployments/
+
+# Gas reporter
+gas-report.txt
+
+# Misc
+*.log
+*.swp
+*.swo
+*~
